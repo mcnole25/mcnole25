@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @mcnole25
 - 👀 I’m interested in math, data, languages & tables
-- 🔢 My favorite numbers are 60, & Phi (0.5√5+0.5) & sqrt 5 (2.236...)
+- 🔢 Favourite numbers: 60, Phi (0.5√5+0.5) & sqrt5 (2.236…)
 - ♾️ I have ASD (Autism Spectrum Disorder)
 - 💾 Final [mcnole25.github.io](https://mcnole25.github.io/2.0) update was on 16 Dec 2026.
