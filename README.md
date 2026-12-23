@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @mcnole25
+- 👋 Hi, I’m @mcnole25 (Wed, 23 Dec 2026)
 - 👀 I’m interested in math, data, languages & tables
 - 🔢 Favourite numbers: 60, Phi (0.5√5+0.5) & sqrt5 (2.236…)
 - ♾️ I have ASD (Autism Spectrum Disorder)
